@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MYFILES\\Documents\\HYC\\\u5317\u79D1\\\u7A0B\u5F0F\u4F5C\u696D\\ch5_hw\\c_code\\6.37\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76B50D81-E1C6-44A7-942B-7AF05A2573C9}|6.37\\6.37.vcxproj|D:\\MYFILES\\Documents\\HYC\\\u5317\u79D1\\\u7A0B\u5F0F\u4F5C\u696D\\ch5_hw\\c_code\\6.37\\source\\Main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{76B50D81-E1C6-44A7-942B-7AF05A2573C9}|6.37\\6.37.vcxproj|solutionrelative:source\\Main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.c",
+              "DocumentMoniker": "D:\\MYFILES\\Documents\\HYC\\\u5317\u79D1\\\u7A0B\u5F0F\u4F5C\u696D\\ch5_hw\\c_code\\6.37\\source\\Main.c",
+              "RelativeDocumentMoniker": "source\\Main.c",
+              "ToolTip": "D:\\MYFILES\\Documents\\HYC\\\u5317\u79D1\\\u7A0B\u5F0F\u4F5C\u696D\\ch5_hw\\c_code\\6.37\\source\\Main.c",
+              "RelativeToolTip": "source\\Main.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-12-04T02:09:39.564Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
